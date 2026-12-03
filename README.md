@@ -1,94 +1,140 @@
 <div align="center">
 
-# Natzxdev
-
-### Software Developer | Minecraft Developer
-
-Application Developer • Minecraft Plugin Developer • Minecraft Server Developer
-
-Turning ideas into applications, plugins, and Minecraft experiences.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&text=Natzxdev&fontSize=75&fontColor=EAF4FF&fontAlignY=42&desc=SOFTWARE%20%2F%2F%20MINECRAFT%20DEVELOPER&descSize=15&descAlignY=62&color=0:020617,40:0C2340,75:075985,100:2563EB&animation=fadeIn"/>
 
 <br>
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Application+Developer;Minecraft+Plugin+Developer;Minecraft+Server+Developer;Building+Ideas+Into+Reality." />
+
+<br><br>
+
 <a href="https://github.com/Natzxdev">
-<img src="https://img.shields.io/badge/GitHub-Natzxdev-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://discord.com/users/1211125229770903654">
-<img src="https://img.shields.io/badge/Discord-Contact-5865F2?style=for-the-badge&logo=discord&logoColor=white">
+<img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
 </a>
 <a href="https://ko-fi.com/natanezra">
-<img src="https://img.shields.io/badge/Ko--fi-Support_Me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white">
+<img src="https://img.shields.io/badge/KO--FI-0B1220?style=for-the-badge&logo=ko-fi&logoColor=29C5F6"/>
 </a>
 <a href="https://sociabuzz.com/itzmeraxz/tribe">
-<img src="https://img.shields.io/badge/SociaBuzz-Support-FF4B6E?style=for-the-badge">
+<img src="https://img.shields.io/badge/SOCIABUZZ-0B1220?style=for-the-badge&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
-
-I'm a developer focused on building digital products, applications, and Minecraft ecosystems.
-
-- 📱 Application Developer — Developing applications and digital platforms.
-- ⚙️ Minecraft Plugin Developer — Creating custom plugins and server systems.
-- 🎮 Minecraft Server Developer — Building, managing, and optimizing Minecraft servers.
-- 🚀 Always learning, experimenting, and developing new technologies.
-
-## 🎯 Main Focus
-
-- Application Development
-- Minecraft Plugin Development
-- Minecraft Server Development
-- Server Management & Optimization
-- Automation & Backend Systems
-
-## 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| [OrityPay](https://github.com/Natzxdev/OrityPay) | Digital payment project |
-| [OrityManager](https://github.com/Natzxdev/OrityManager) | Minecraft server management |
-| [OrityNotify](https://github.com/Natzxdev/OrityNotify) | Notification system |
-
-## 🛠️ Tech & Tools
-
-<p>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</p>
-
-## 📊 GitHub Statistics
+<h2 align="center">◈ ABOUT ME</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Natzxdev&show_icons=true&theme=github_dark&hide_border=true">
+**Hello, I'm Natzxdev.**
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Natzxdev&layout=compact&theme=github_dark&hide_border=true">
+A developer focused on building digital products, applications, and Minecraft ecosystems.
+
+I enjoy transforming ideas into functional software, custom plugins, and reliable server systems.
 
 </div>
 
-## 📈 Contribution Activity
+<br>
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+<img src="https://img.icons8.com/fluency/96/source-code.png" width="48"/>
+
+### APPLICATIONS
+
+Application development and digital platforms.
+
+</td>
+<td width="33%" align="center">
+
+<img src="https://img.icons8.com/fluency/96/plugin.png" width="48"/>
+
+### MINECRAFT PLUGINS
+
+Custom plugins, features, and server systems.
+
+</td>
+<td width="33%" align="center">
+
+<img src="https://img.icons8.com/fluency/96/server.png" width="48"/>
+
+### MINECRAFT SERVERS
+
+Server development, management, and optimization.
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">◈ DEVELOPMENT STACK</h2>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Natzxdev&theme=github-compact&hide_border=true&area=true">
+<img src="https://skillicons.dev/icons?i=java,javascript,html,css,mysql,git,github,linux,vscode,idea,gradle&theme=dark&perline=6"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/JAVA-38BDF8?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/GRADLE-02303A?style=flat-square&logo=gradle&logoColor=white"/>
 
 </div>
 
 ---
 
+<h2 align="center">◈ SELECTED PROJECTS</h2>
+
 <div align="center">
 
-### Let's Build Something Great.
+<a href="https://github.com/Natzxdev/OrityPay">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Natzxdev&repo=OrityPay&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9&icon_color=38BDF8"/>
+</a>
+<a href="https://github.com/Natzxdev/OrityManager">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Natzxdev&repo=OrityManager&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9&icon_color=38BDF8"/>
+</a>
+<a href="https://github.com/Natzxdev/OrityNotify">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Natzxdev&repo=OrityNotify&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9&icon_color=38BDF8"/>
+</a>
 
-Thanks for visiting my profile!
+</div>
 
-<img src="https://komarev.com/ghpvc/?username=Natzxdev&style=for-the-badge&color=red&label=PROFILE+VIEWS">
+---
+
+<h2 align="center">◈ CONNECT WITH ME</h2>
+
+<div align="center">
+
+<a href="https://discord.com/users/1211125229770903654">
+<img src="https://img.shields.io/badge/Discord-Connect-2563EB?style=for-the-badge&logo=discord&logoColor=white"/>
+</a>
+
+<a href="https://ko-fi.com/natanezra">
+<img src="https://img.shields.io/badge/Ko--fi-Support_My_Work-0EA5E9?style=for-the-badge&logo=ko-fi&logoColor=white"/>
+</a>
+
+<a href="https://sociabuzz.com/itzmeraxz/tribe">
+<img src="https://img.shields.io/badge/SociaBuzz-Support-0284C7?style=for-the-badge"/>
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=Natzxdev&style=for-the-badge&color=0369A1&label=PROFILE+VIEWS"/>
+
+<br><br>
+
+### `CODE • CREATE • INNOVATE`
+
+<sub>Turning concepts into digital experiences.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:2563EB&height=100&section=footer"/>
 
 </div>
