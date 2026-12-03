@@ -91,24 +91,6 @@ Server development, management, and optimization.
 
 ---
 
-<h2 align="center">◈ SELECTED PROJECTS</h2>
-
-<div align="center">
-
-<a href="https://github.com/Natzxdev/OrityPay">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Natzxdev&repo=OrityPay&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9&icon_color=38BDF8"/>
-</a>
-<a href="https://github.com/Natzxdev/OrityManager">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Natzxdev&repo=OrityManager&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9&icon_color=38BDF8"/>
-</a>
-<a href="https://github.com/Natzxdev/OrityNotify">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Natzxdev&repo=OrityNotify&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9&icon_color=38BDF8"/>
-</a>
-
-</div>
-
----
-
 <h2 align="center">◈ CONNECT WITH ME</h2>
 
 <div align="center">
