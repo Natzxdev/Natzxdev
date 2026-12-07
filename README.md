@@ -1,58 +1,49 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:071A33,45:0B3D78,100:168BFF&text=NATZXDEV&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=Building%20ideas%20into%20digital%20experiences&descAlignY=59&descSize=14&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:06152B,35:0A2F5D,72:1266B5,100:38A2FF&text=NATZXDEV&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=Code%20with%20purpose.%20Build%20with%20passion.&descAlignY=60&descSize=15&animation=fadeIn" />
 
 <p>
-  <a href="https://github.com/Natzxdev"><img src="https://img.shields.io/badge/GitHub-Natzxdev-0B1F3A?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/Natzxdev"><img src="https://img.shields.io/badge/GitHub-Natzxdev-0A2545?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://discord.com/users/1211125229770903654"><img src="https://img.shields.io/badge/Discord-Connect-1769D2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="https://sociabuzz.com/natzxdev/give"><img src="https://img.shields.io/badge/Support%20My%20Work-SociaBuzz-147DCE?style=for-the-badge&logo=ko-fi&logoColor=white" /></a>
+  <a href="https://sociabuzz.com/natzxdev/give"><img src="https://img.shields.io/badge/Support-SociaBuzz-147DCE?style=for-the-badge&logo=ko-fi&logoColor=white" /></a>
 </p>
 
-**Application Developer · Website Developer · Minecraft Plugin Developer · Minecraft Server Developer**
+**APPLICATION DEVELOPER** &nbsp;·&nbsp; **WEBSITE DEVELOPER**  
+**MINECRAFT PLUGIN DEVELOPER** &nbsp;·&nbsp; **MINECRAFT SERVER DEVELOPER**
 
 </div>
 
 ---
 
-### About
+## About me
 
-I build applications, websites, and Minecraft projects with a focus on practical features, clean interfaces, and reliable performance.
+I enjoy turning ideas into useful digital products — from applications and websites to custom Minecraft tools and server systems. I care about clean structure, practical features, and a polished user experience.
 
-### What I work on
-
-| **Applications** | **Web Development** |
-|:---:|:---:|
-| Building useful apps and tools | Creating modern web experiences |
-| **Minecraft Plugins** | **Minecraft Servers** |
-| Developing custom gameplay features | Building and maintaining server systems |
-
-### Featured projects
+## Selected work
 
 <div align="center">
 
-<a href="https://github.com/Natzxdev/Ority-Launcher"><strong>Ority Launcher</strong></a> · Minecraft launcher project
-
-<a href="https://github.com/Natzxdev/PackLoader"><strong>PackLoader</strong></a> · Resource and pack loading project
-
-<a href="https://github.com/Natzxdev/SpearAttributeSwapFixer"><strong>SpearAttributeSwapFixer</strong></a> · Minecraft utility / fix
+<a href="https://github.com/Natzxdev/Ority-Launcher"><img src="https://img.shields.io/badge/ORITY%20LAUNCHER-Explore%20project-0B315C?style=for-the-badge&logo=github&logoColor=8CC8FF" /></a>
+<a href="https://github.com/Natzxdev/PackLoader"><img src="https://img.shields.io/badge/PACKLOADER-Explore%20project-0B315C?style=for-the-badge&logo=github&logoColor=8CC8FF" /></a>
+<a href="https://github.com/Natzxdev/SpearAttributeSwapFixer"><img src="https://img.shields.io/badge/SPEAR%20ATTRIBUTE%20SWAP%20FIXER-Explore%20project-0B315C?style=for-the-badge&logo=github&logoColor=8CC8FF" /></a>
 
 </div>
 
-### GitHub statistics
+## GitHub overview
 
 <div align="center">
 
-<img width="96%" src="https://ghstats.dev/api/card?username=Natzxdev&theme=midnight&bg=071A33&text=C9D1D9&title_color=58A6FF&icon_color=58A6FF&border_radius=16&hide_border=true" alt="GitHub statistics" />
+<img src="./profile/stats.svg" width="100%" alt="GitHub overview statistics" />
 
-<img width="96%" src="./profile/metrics-languages.svg" alt="Most used programming languages" />
+<img src="./profile/languages.svg" width="100%" alt="Most used programming languages" />
 
 </div>
 
-### Contribution activity
+## Contribution activity
 
 <div align="center">
 
-<img width="100%" src="./profile/metrics-activity.svg" alt="Contribution activity" />
+<img src="./profile/contributions.svg" width="100%" alt="Contribution activity over the last year" />
 
 </div>
 
@@ -60,8 +51,8 @@ I build applications, websites, and Minecraft projects with a focus on practical
 
 <div align="center">
 
-*Thanks for stopping by.*
+**Thanks for visiting my profile.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=105&color=0:168BFF,55:0B3D78,100:071A33" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=125&color=0:38A2FF,45:1266B5,100:06152B" />
 
 </div>
