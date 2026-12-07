@@ -20,7 +20,7 @@
 
 ## About me
 
-I enjoy turning ideas into useful digital products — from applications and websites to custom Minecraft tools and server systems. I care about clean structure, practical features, and a polished user experience.
+I enjoy turning ideas into useful digital products - from applications and websites to custom Minecraft tools and server systems. I care about clean structure, practical features, and a polished user experience.
 
 ## TECH STACK & TOOLS
 
