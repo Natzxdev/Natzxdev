@@ -25,7 +25,7 @@ I enjoy turning ideas into useful digital products - from applications and websi
 ## TECH STACK & TOOLS
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,java,kotlin,python,html,css,php,nodejs,react,androidstudio,gradle,maven,git,github,gitlab,vscode,idea,linux,docker,cloudflare,workers,mysql,mongodb,sqlite,firebase,vercel" />
+  <img src="https://skillicons.dev/icons?i=js,ts,java,kotlin,python,html,css,rust,php,nodejs,react,androidstudio,gradle,maven,github,vscode,docker,cloudflare,workers,mysql,mongodb,sqlite,firebase,vercel" />
 </div>
 
 ## Selected work
