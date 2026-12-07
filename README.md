@@ -36,14 +36,14 @@ I enjoy turning ideas into functional projects, developing custom features, and 
 <tr>
 <td width="50%" valign="top">
 
-**01 — APPLICATION DEVELOPMENT**
+**01.APPLICATION DEVELOPMENT**
 
 Developing applications with practical functionality, structured interfaces, and efficient systems.
 
 </td>
 <td width="50%" valign="top">
 
-**02 — WEBSITE DEVELOPMENT**
+**02.WEBSITE DEVELOPMENT**
 
 Building modern websites with responsive layouts, clean interfaces, and reliable functionality.
 
@@ -52,14 +52,14 @@ Building modern websites with responsive layouts, clean interfaces, and reliable
 <tr>
 <td width="50%" valign="top">
 
-**03 — MINECRAFT PLUGIN DEVELOPMENT**
+**03.MINECRAFT PLUGIN DEVELOPMENT**
 
 Creating custom Minecraft plugins, gameplay mechanics, integrations, and server-side features.
 
 </td>
 <td width="50%" valign="top">
 
-**04 — MINECRAFT SERVER DEVELOPMENT**
+**04.MINECRAFT SERVER DEVELOPMENT**
 
 Developing server infrastructure, configurations, management systems, and gameplay experiences.
 
