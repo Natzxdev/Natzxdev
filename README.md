@@ -1,15 +1,18 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:06152B,35:0A2F5D,72:1266B5,100:38A2FF&text=NATZXDEV&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=Code%20with%20purpose.%20Build%20with%20passion.&descAlignY=60&descSize=15&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&text=Natzxdev&fontSize=75&fontColor=EAF4FF&fontAlignY=42&desc=SOFTWARE%20%2F%2F%20MINECRAFT%20DEVELOPER&descSize=15&descAlignY=62&color=0:020617,40:0C2340,75:075985,100:2563EB&animation=fadeIn"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Application+Developer;Minecraft+Plugin+Developer;Minecraft+Server+Developer;Building+Ideas+Into+Reality." />
+
+<br><br>
 
 <p>
   <a href="https://github.com/Natzxdev"><img src="https://img.shields.io/badge/GitHub-Natzxdev-0A2545?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://discord.com/users/1211125229770903654"><img src="https://img.shields.io/badge/Discord-Connect-1769D2?style=for-the-badge&logo=discord&logoColor=white" /></a>
   <a href="https://sociabuzz.com/natzxdev/give"><img src="https://img.shields.io/badge/Support-SociaBuzz-147DCE?style=for-the-badge&logo=ko-fi&logoColor=white" /></a>
 </p>
-
-**APPLICATION DEVELOPER** &nbsp;·&nbsp; **WEBSITE DEVELOPER**  
-**MINECRAFT PLUGIN DEVELOPER** &nbsp;·&nbsp; **MINECRAFT SERVER DEVELOPER**
 
 </div>
 
