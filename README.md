@@ -20,25 +20,21 @@ I build applications, websites, and Minecraft projects with a focus on practical
 
 ### What I work on
 
-<div align="center">
-
 | **Applications** | **Web Development** |
 |:---:|:---:|
 | Building useful apps and tools | Creating modern web experiences |
-
 | **Minecraft Plugins** | **Minecraft Servers** |
-|:---:|:---:|
 | Developing custom gameplay features | Building and maintaining server systems |
-
-</div>
 
 ### Featured projects
 
 <div align="center">
 
-<a href="https://github.com/Natzxdev/Ority-Launcher"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Natzxdev&repo=Ority-Launcher&theme=transparent&hide_border=true&border_radius=14&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" /></a>
-<a href="https://github.com/Natzxdev/PackLoader"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Natzxdev&repo=PackLoader&theme=transparent&hide_border=true&border_radius=14&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" /></a>
-<a href="https://github.com/Natzxdev/SpearAttributeSwapFixer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Natzxdev&repo=SpearAttributeSwapFixer&theme=transparent&hide_border=true&border_radius=14&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" /></a>
+<a href="https://github.com/Natzxdev/Ority-Launcher"><strong>Ority Launcher</strong></a> · Minecraft launcher project
+
+<a href="https://github.com/Natzxdev/PackLoader"><strong>PackLoader</strong></a> · Resource and pack loading project
+
+<a href="https://github.com/Natzxdev/SpearAttributeSwapFixer"><strong>SpearAttributeSwapFixer</strong></a> · Minecraft utility / fix
 
 </div>
 
@@ -46,14 +42,9 @@ I build applications, websites, and Minecraft projects with a focus on practical
 
 <div align="center">
 
-<a href="https://github.com/Natzxdev">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Natzxdev&show_icons=true&hide_border=true&border_radius=16&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&include_all_commits=true" />
-</a>
-<a href="https://github.com/Natzxdev">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Natzxdev&layout=compact&hide_border=true&border_radius=16&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9" />
-</a>
+<img width="96%" src="https://ghstats.dev/api/card?username=Natzxdev&theme=midnight&bg=071A33&text=C9D1D9&title_color=58A6FF&icon_color=58A6FF&border_radius=16&hide_border=true" alt="GitHub statistics" />
 
-<img width="96%" src="https://streak-stats.demolab.com?user=Natzxdev&theme=transparent&hide_border=true&border_radius=16&ring=168BFF&fire=168BFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" />
+<img width="96%" src="./profile/metrics-languages.svg" alt="Most used programming languages" />
 
 </div>
 
