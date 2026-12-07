@@ -22,6 +22,12 @@
 
 I enjoy turning ideas into useful digital products — from applications and websites to custom Minecraft tools and server systems. I care about clean structure, practical features, and a polished user experience.
 
+## TECH STACK & TOOLS
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,java,kotlin,python,html,css,php,nodejs,react,androidstudio,gradle,maven,git,github,gitlab,vscode,idea,linux,docker,cloudflare,workers,mysql,mongodb,sqlite,firebase,vercel" />
+</div>
+
 ## Selected work
 
 <div align="center">
