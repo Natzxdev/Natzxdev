@@ -1,82 +1,96 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&text=Natzxdev&fontSize=80&fontColor=EAF4FF&fontAlignY=42&desc=SOFTWARE%20%2F%2F%20WEB%20%2F%2F%20MINECRAFT%20DEVELOPER&descSize=13&descAlignY=63&color=0:020617,50:0C2340,100:1D4ED8&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=3"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=36&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&height=65&lines=NATZXDEV."/>
+
+### SOFTWARE ENGINEER & MINECRAFT DEVELOPER
+
+<p>
+Building applications, websites, plugins, and Minecraft server systems.
+</p>
 
 <br/>
 
 <a href="https://github.com/Natzxdev">
-<img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://discord.com/users/1211125229770903654">
-<img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+<img src="https://img.shields.io/badge/DISCORD-111827?style=for-the-badge&logo=discord&logoColor=5865F2"/>
 </a>
 <a href="https://sociabuzz.com/natzxdev/give">
-<img src="https://img.shields.io/badge/SOCIABUZZ-0284C7?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/SUPPORT-111827?style=for-the-badge&logo=ko-fi&logoColor=38BDF8"/>
 </a>
 
 <br/><br/>
 
-`DESIGN` &nbsp; • &nbsp; `DEVELOP` &nbsp; • &nbsp; `INNOVATE`
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=3"/>
 
 </div>
 
----
+<br/>
 
-<div align="center">
+## 01 / INTRODUCTION
 
-## ABOUT ME
+Hi, I'm **Natzxdev**.
 
-**Hello, I'm Natzxdev.**
+I develop software and build digital experiences across multiple platforms, with a focus on application development, website development, and the Minecraft ecosystem.
 
-A developer focused on building applications, websites, and Minecraft ecosystems.
+My work revolves around creating functional solutions, custom systems, and projects that bring ideas into reality.
 
-I enjoy creating functional software, developing custom systems, and turning ideas into real-world projects through code.
+<br/>
 
-</div>
-
----
-
-## WHAT I DO
+## 02 / SPECIALIZATION
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01 / APPLICATION DEVELOPMENT
+<img src="https://img.shields.io/badge/01-APPLICATIONS-0C2340?style=flat-square&labelColor=0C2340"/>
 
-Developing applications with functional interfaces, efficient systems, and practical features.
+### Application Development
+
+Developing applications with practical functionality, structured interfaces, and efficient systems.
 
 </td>
 <td width="50%" valign="top">
 
-### 02 / WEBSITE DEVELOPMENT
+<img src="https://img.shields.io/badge/02-WEBSITES-0C2340?style=flat-square&labelColor=0C2340"/>
 
-Building modern websites with responsive layouts, clean interfaces, and reliable functionality.
+### Website Development
+
+Building modern websites with responsive layouts, clean design, and reliable functionality.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 03 / MINECRAFT PLUGIN DEVELOPMENT
+<img src="https://img.shields.io/badge/03-PLUGINS-0C2340?style=flat-square&labelColor=0C2340"/>
 
-Creating custom Minecraft plugins, gameplay mechanics, server integrations, and unique features.
+### Minecraft Plugin Development
+
+Creating custom plugins, gameplay mechanics, integrations, and server-side features.
 
 </td>
 <td width="50%" valign="top">
 
-### 04 / MINECRAFT SERVER DEVELOPMENT
+<img src="https://img.shields.io/badge/04-SERVERS-0C2340?style=flat-square&labelColor=0C2340"/>
 
-Developing server infrastructure, configurations, management systems, and gameplay experiences.
+### Minecraft Server Development
+
+Building server infrastructure, configurations, management systems, and gameplay experiences.
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## TECH STACK
+## 03 / TECHNOLOGIES
 
 <div align="center">
 
@@ -84,17 +98,17 @@ Developing server infrastructure, configurations, management systems, and gamepl
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/JAVA-38BDF8?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/GRADLE-02303A?style=flat-square&logo=gradle&logoColor=white"/>
+<img src="https://img.shields.io/badge/JAVA-0B1220?style=flat-square&logo=openjdk&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-0B1220?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
+<img src="https://img.shields.io/badge/HTML5-0B1220?style=flat-square&logo=html5&logoColor=E34F26"/>
+<img src="https://img.shields.io/badge/CSS3-0B1220?style=flat-square&logo=css3&logoColor=1572B6"/>
+<img src="https://img.shields.io/badge/GRADLE-0B1220?style=flat-square&logo=gradle&logoColor=38BDF8"/>
 
 </div>
 
----
+<br/>
 
-## FEATURED PROJECTS
+## 04 / SELECTED WORKS
 
 <div align="center">
 
@@ -113,9 +127,9 @@ Developing server infrastructure, configurations, management systems, and gamepl
 
 </div>
 
----
+<br/>
 
-## GITHUB STATISTICS
+## 05 / GITHUB ANALYTICS
 
 <div align="center">
 
@@ -129,48 +143,48 @@ Developing server infrastructure, configurations, management systems, and gamepl
 
 </div>
 
----
+<br/>
 
-## CONTRIBUTION ACTIVITY
+## 06 / CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Natzxdev&bg_color=0D1117&color=38BDF8&line=22C55E&point=4ADE80&area=true&area_color=166534&hide_border=true&custom_title=Natzxdev%20Contribution%20Activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Natzxdev&bg_color=0D1117&color=60A5FA&line=22C55E&point=4ADE80&area=true&area_color=166534&hide_border=true&custom_title=Contribution%20Activity"/>
 
 </div>
 
----
+<br/>
 
-## CONNECT WITH ME
+## 07 / CONNECT
 
 <div align="center">
 
 <a href="https://github.com/Natzxdev">
-<img src="https://img.shields.io/badge/GitHub-Visit_Profile-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE_MY_WORK-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://discord.com/users/1211125229770903654">
-<img src="https://img.shields.io/badge/Discord-Contact_Me-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+<img src="https://img.shields.io/badge/DISCORD-GET_IN_TOUCH-111827?style=for-the-badge&logo=discord&logoColor=5865F2"/>
 </a>
 
 <br/><br/>
 
 <a href="https://sociabuzz.com/natzxdev/give">
-<img src="https://img.shields.io/badge/Support_My_Work-SociaBuzz-0284C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SOCIABUZZ-SUPPORT_MY_WORK-075985?style=for-the-badge"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Natzxdev&style=for-the-badge&color=1D4ED8&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=Natzxdev&style=flat-square&color=2563EB&label=PROFILE+VIEWS"/>
 
 <br/><br/>
 
-**DESIGN · DEVELOP · INNOVATE**
+### `BUILD SOMETHING THAT MATTERS.`
 
-<sub>Turning ideas into reality through code.</sub>
+<sub>Designed & developed by Natzxdev.</sub>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:2563EB&height=110&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0C2340,100:1D4ED8&height=120&section=footer"/>
 
 </div>
