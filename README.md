@@ -11,7 +11,7 @@
 <p>
   <a href="https://github.com/Natzxdev"><img src="https://img.shields.io/badge/GitHub-Natzxdev-0A2545?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://discord.com/users/1211125229770903654"><img src="https://img.shields.io/badge/Discord-Connect-1769D2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="https://sociabuzz.com/natzxdev/give"><img src="https://img.shields.io/badge/Support-SociaBuzz-147DCE?style=for-the-badge&logo=ko-fi&logoColor=white" /></a>
+  <a href="https://sociabuzz.com/natzxdev/tribe"><img src="https://img.shields.io/badge/Support-SociaBuzz-147DCE?style=for-the-badge&logo=ko-fi&logoColor=white" /></a>
 </p>
 
 </div>
