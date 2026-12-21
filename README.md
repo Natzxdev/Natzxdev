@@ -33,6 +33,7 @@ I enjoy turning ideas into useful digital products - from applications and websi
 <div align="center">
 
 <a href="https://github.com/Natzxdev/Ority-Launcher"><img src="https://img.shields.io/badge/ORITY%20LAUNCHER-Explore%20project-0B315C?style=for-the-badge&logo=github&logoColor=8CC8FF" /></a>
+<a href="https://github.com/Natzxdev/OrityRust-Launcher"><img src="https://img.shields.io/badge/ORITYRUST%20LAUNCHER-Explore%20project-0B315C?style=for-the-badge&logo=github&logoColor=8CC8FF" /></a>
 <a href="https://github.com/Natzxdev/PackLoader"><img src="https://img.shields.io/badge/PACKLOADER-Explore%20project-0B315C?style=for-the-badge&logo=github&logoColor=8CC8FF" /></a>
 <a href="https://github.com/Natzxdev/SpearAttributeSwapFixer"><img src="https://img.shields.io/badge/SPEAR%20ATTRIBUTE%20SWAP%20FIXER-Explore%20project-0B315C?style=for-the-badge&logo=github&logoColor=8CC8FF" /></a>
 
